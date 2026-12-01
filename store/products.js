@@ -1,5 +1,5 @@
 /* مولّد تلقائيًا من products.json — لا تعدّل هذا الملف، عدّل products.json ثم شغّل build-products.py */
-window.AWLAMY_META={"schema": 1, "fx": {"base": "USD", "egp": 54.407195, "updated": "2026-12-01T00:02:31Z", "source": "https://open.er-api.com/v6/latest/USD"}};
+window.AWLAMY_META={"schema": 1, "fx": {"base": "USD", "egp": 54.407195, "updated": "2026-12-01T22:36:28Z", "source": "https://open.er-api.com/v6/latest/USD"}};
 window.AWLAMY_CONFIG={"supportEmail": "", "deliveryMode": "manual", "thankYouUrl": "thank-you.html"};
 window.AWLAMY_PRODUCTS=[
   {slug:'blogger-template', title:'قالب بلوجر للمتاجر', tag:'قالب', cover:'cover-template.png', desc:'قالب بلوجر بأسود عميق وذهبي هادئ. سريع ومتجاوب، بلا خطوط أو سكربتات خارجية. واجهة متجر تليق بمنتجك.', was:820, price:570, usd:10.48, fileId:'', links:{gumroad:'', paymob:''}},
