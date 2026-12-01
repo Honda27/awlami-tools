@@ -1,0 +1,43 @@
+# تحديث سعر الصرف تلقائيًا في store/products.json (بدون مفاتيح، مصدر مجاني).
+# الملفات داخل مجلد store/ في الريبو، فالخطوات كلها تشتغل من جواه.
+name: update-store-fx
+
+on:
+  schedule:
+    - cron: '15 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fx:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: store
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: جلب سعر الدولار مقابل الجنيه
+        run: |
+          curl -fsS --max-time 25 https://open.er-api.com/v6/latest/USD -o /tmp/fx.json
+          python3 - <<'PY'
+          import json, datetime
+          fx=json.load(open('/tmp/fx.json'))
+          egp=fx['rates']['EGP']
+          d=json.load(open('products.json',encoding='utf-8'))
+          d['meta']['fx']['egp']=round(float(egp),6)
+          d['meta']['fx']['updated']=datetime.datetime.utcnow().replace(microsecond=0).isoformat()+'Z'
+          json.dump(d,open('products.json','w',encoding='utf-8'),ensure_ascii=False,indent=2)
+          print('EGP per USD =',egp)
+          PY
+          python3 build-products.py
+
+      - name: حفظ التغيير
+        run: |
+          git config user.name "awlamy-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add products.json products.js
+          git diff --cached --quiet || git commit -m "تحديث سعر الصرف تلقائيًا"
+          git push
