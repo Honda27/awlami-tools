@@ -1,0 +1,1 @@
+{"name": "مولد كلمات المرور القوية | أولامي", "short_name": "كلمات مرور", "start_url": "./passgen.html", "scope": "./", "display": "standalone", "background_color": "#0a0906", "theme_color": "#0a0906", "lang": "ar", "dir": "rtl", "icons": [{"src": "passgen.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

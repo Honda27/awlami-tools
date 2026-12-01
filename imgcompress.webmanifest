@@ -1,0 +1,1 @@
+{"name": "ضغط الصور وتصغير حجمها | أولامي", "short_name": "ضغط الصور", "start_url": "./imgcompress.html", "scope": "./", "display": "standalone", "background_color": "#0a0906", "theme_color": "#0a0906", "lang": "ar", "dir": "rtl", "icons": [{"src": "imgcompress.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

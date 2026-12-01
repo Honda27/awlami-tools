@@ -1,0 +1,1 @@
+{"name": "عجلة القرعة العشوائية | أولامي", "short_name": "القرعة", "start_url": "./wheel.html", "scope": "./", "display": "standalone", "background_color": "#0a0906", "theme_color": "#0a0906", "lang": "ar", "dir": "rtl", "icons": [{"src": "wheel.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

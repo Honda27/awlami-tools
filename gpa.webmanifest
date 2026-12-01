@@ -1,0 +1,1 @@
+{"name": "حاسبة المعدل التراكمي والنسبة الموزونة | أولامي", "short_name": "المعدل", "start_url": "./gpa.html", "scope": "./", "display": "standalone", "background_color": "#0a0906", "theme_color": "#0a0906", "lang": "ar", "dir": "rtl", "icons": [{"src": "gpa.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

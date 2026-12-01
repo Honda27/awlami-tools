@@ -1,0 +1,1 @@
+{"name": "تشفير وفك Base64 وترميز الروابط | أولامي", "short_name": "Base64", "start_url": "./base64.html", "scope": "./", "display": "standalone", "background_color": "#0a0906", "theme_color": "#0a0906", "lang": "ar", "dir": "rtl", "icons": [{"src": "base64.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "محول مقاسات الملابس والأحذية | أولامي", "short_name": "المقاسات", "start_url": "./sizes.html", "scope": "./", "display": "standalone", "background_color": "#0a0906", "theme_color": "#0a0906", "lang": "ar", "dir": "rtl", "icons": [{"src": "sizes.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

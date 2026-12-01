@@ -1,0 +1,1 @@
+{"name": "حاسبة الفائدة المركبة والادخار | أولامي", "short_name": "الادخار", "start_url": "./invest.html", "scope": "./", "display": "standalone", "background_color": "#0a0906", "theme_color": "#0a0906", "lang": "ar", "dir": "rtl", "icons": [{"src": "invest.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

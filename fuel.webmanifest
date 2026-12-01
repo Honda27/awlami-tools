@@ -1,0 +1,1 @@
+{"name": "حاسبة استهلاك الوقود وتكلفة الرحلة | أولامي", "short_name": "الوقود", "start_url": "./fuel.html", "scope": "./", "display": "standalone", "background_color": "#0a0906", "theme_color": "#0a0906", "lang": "ar", "dir": "rtl", "icons": [{"src": "fuel.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

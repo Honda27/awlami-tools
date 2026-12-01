@@ -1,0 +1,1 @@
+{"name": "عداد الكلمات والحروف | أولامي", "short_name": "كلمات", "start_url": "./words.html", "scope": "./", "display": "standalone", "background_color": "#0a0906", "theme_color": "#0a0906", "lang": "ar", "dir": "rtl", "icons": [{"src": "words.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

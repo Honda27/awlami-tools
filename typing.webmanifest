@@ -1,0 +1,1 @@
+{"name": "اختبار سرعة الكتابة بالعربية | أولامي", "short_name": "الكتابة", "start_url": "./typing.html", "scope": "./", "display": "standalone", "background_color": "#0a0906", "theme_color": "#0a0906", "lang": "ar", "dir": "rtl", "icons": [{"src": "typing.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

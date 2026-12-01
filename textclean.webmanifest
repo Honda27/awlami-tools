@@ -1,0 +1,1 @@
+{"name": "تنظيف وتنسيق النصوص العربية | أولامي", "short_name": "تنظيف النص", "start_url": "./textclean.html", "scope": "./", "display": "standalone", "background_color": "#0a0906", "theme_color": "#0a0906", "lang": "ar", "dir": "rtl", "icons": [{"src": "textclean.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

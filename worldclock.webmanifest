@@ -1,0 +1,1 @@
+{"name": "ساعة العالم وفرق التوقيت | أولامي", "short_name": "التوقيت", "start_url": "./worldclock.html", "scope": "./", "display": "standalone", "background_color": "#0a0906", "theme_color": "#0a0906", "lang": "ar", "dir": "rtl", "icons": [{"src": "worldclock.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

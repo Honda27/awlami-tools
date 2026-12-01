@@ -1,0 +1,1 @@
+{"name": "ساعة إيقاف ومؤقت تنازلي | أولامي", "short_name": "المؤقت", "start_url": "./stopwatch.html", "scope": "./", "display": "standalone", "background_color": "#0a0906", "theme_color": "#0a0906", "lang": "ar", "dir": "rtl", "icons": [{"src": "stopwatch.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}
