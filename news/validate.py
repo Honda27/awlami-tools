@@ -92,12 +92,20 @@ if doc:
     if DO_HEAD:
         urls = sorted({s["url"] for it in items for s in it.get("sources", []) if "url" in s})
         for u in urls:
-            try:
-                req = urllib.request.Request(u, method="HEAD",
-                    headers={"User-Agent": "awlami-news-validator/1"})
-                urllib.request.urlopen(req, timeout=10)
-            except Exception as e:
-                err(f"HEAD failed {u}: {e}")
+            ok = False
+            last = ""
+            for method, ua in (("HEAD", "awlami-news-validator/1"),
+                               ("GET", "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36")):
+                try:
+                    req = urllib.request.Request(u, method=method,
+                        headers={"User-Agent": ua})
+                    urllib.request.urlopen(req, timeout=10)
+                    ok = True
+                    break
+                except Exception as e:
+                    last = f"{method} {e}"
+            if not ok:
+                err(f"link check failed {u}: {last}")
 
 if errs:
     print("FAIL")
