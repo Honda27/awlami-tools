@@ -65,6 +65,11 @@ if doc:
         if it.get("section") not in SECTIONS: err(f"item[{i}] bad section")
         if it.get("trust") not in TRUST: err(f"item[{i}] bad trust")
         if it.get("lang") != "ar": err(f"item[{i}] lang != ar")
+        topics = it.get("topics")
+        if topics is not None:
+            if not isinstance(topics, list) or len(topics) > 3 or \
+               any(not isinstance(t, str) or not t.strip() for t in topics):
+                err(f"item[{i}] topics must be a list of <= 3 non-empty strings")
         srcs = it.get("sources", [])
         if not isinstance(srcs, list) or len(srcs) < 1:
             err(f"item[{i}] needs >= 1 source")
