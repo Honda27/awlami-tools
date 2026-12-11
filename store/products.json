@@ -3,8 +3,8 @@
     "schema": 1,
     "fx": {
       "base": "USD",
-      "egp": 54.072342,
-      "updated": "2026-12-10T19:39:45Z",
+      "egp": 54.250799,
+      "updated": "2026-12-11T20:49:51Z",
       "source": "https://open.er-api.com/v6/latest/USD"
     }
   },
