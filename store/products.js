@@ -1,9 +1,9 @@
 /* مولّد تلقائيًا من products.json — لا تعدّل هذا الملف، عدّل products.json ثم شغّل build-products.py */
-window.AWLAMY_META={"schema": 1, "fx": {"base": "USD", "egp": 54.250799, "updated": "2026-12-11T20:49:51Z", "source": "https://open.er-api.com/v6/latest/USD"}};
+window.AWLAMY_META={"schema": 1, "fx": {"base": "USD", "egp": 54.239745, "updated": "2026-12-12T19:38:03Z", "source": "https://open.er-api.com/v6/latest/USD"}};
 window.AWLAMY_CONFIG={"supportEmail": "", "deliveryMode": "manual", "thankYouUrl": "thank-you.html"};
 window.AWLAMY_PRODUCTS=[
   {slug:'blogger-template', title:'قالب بلوجر للمتاجر', tag:'قالب', cover:'cover-template.png', desc:'قالب بلوجر بأسود عميق وذهبي هادئ. سريع ومتجاوب، بلا خطوط أو سكربتات خارجية. واجهة متجر تليق بمنتجك.', was:820, price:570, usd:10.51, fileId:'', links:{gumroad:'', paymob:''}},
-  {slug:'kids-coloring', title:'حزمة تلوين الأطفال', tag:'PDF للطباعة', cover:'cover-kids.png', desc:'12 رسمة كبيرة بخطوط نظيفة على ورق A4. تصميم أصلي بالكامل، جاهز للطباعة من أول مرة.', was:220, price:150, usd:2.76, fileId:'', links:{gumroad:'', paymob:''}},
+  {slug:'kids-coloring', title:'حزمة تلوين الأطفال', tag:'PDF للطباعة', cover:'cover-kids.png', desc:'12 رسمة كبيرة بخطوط نظيفة على ورق A4. تصميم أصلي بالكامل، جاهز للطباعة من أول مرة.', was:220, price:150, usd:2.77, fileId:'', links:{gumroad:'', paymob:''}},
   {slug:'mandala', title:'حزمة ماندالا للكبار', tag:'PDF للطباعة', cover:'cover-mandala.png', desc:'20 لوحة ماندالا وأنماط هندسية بحجم A4. تفاصيل دقيقة تمنحك ساعات من التركيز.', was:270, price:190, usd:3.50, fileId:'', links:{gumroad:'', paymob:''}},
   {slug:'game-icons', title:'حزمة أيقونات الألعاب', tag:'أصول ألعاب', cover:'cover-assets.png', desc:'26 أيقونة شفافة بدقة 256 و64 مع Spritesheet. جاهزة للاستخدام التجاري من لحظة التحميل.', was:490, price:340, usd:6.27, fileId:'', links:{gumroad:'', paymob:''}},
   {slug:'ppt-pack', title:'حزمة العروض التقديمية', tag:'PowerPoint', cover:'cover-ppt.png', desc:'60 شريحة في ثلاثة أنماط. لكل نمط رسومه وجداوله، وكل عنصر قابل للتعديل. عرضك يبدأ من هنا.', was:450, price:315, usd:5.81, fileId:'1iPp__cJkCiQII7lAn8YZQDzDKnJ_cQuJ', links:{gumroad:'', paymob:''}},
